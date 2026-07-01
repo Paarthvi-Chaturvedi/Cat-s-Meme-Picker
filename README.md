@@ -1,19 +1,78 @@
-# Getting Started
-Install the dependencies and run the project
-```
-npm install
-npm start
-```
+# 🐱 Cat Meme Picker
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+A fun JavaScript project that recommends a random cat meme based on your current mood.
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
+Users simply choose an emotion, optionally filter for GIFs, and the app displays a matching cat image or animation.
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+---
 
-Happy Coding!
+## ✨ Features
+
+- Choose your current emotion from a list
+- Filter results to show only animated GIFs
+- Randomly selects a matching cat meme
+- Displays the selected meme inside a pop-up modal
+- Clean and responsive user interface
+
+---
+
+## 🛠️ Built With
+
+- HTML5
+- CSS3
+- JavaScript (ES6 Modules)
+
+---
+
+# 🚀 How It Works
+
+### 1. Select Your Emotion
+
+When the page loads, the application automatically reads all available emotion tags from the cat data and generates radio buttons such as:
+
+- Happy
+- Sad
+- Hungry
+- Relaxed
+- Moody
+- Scared
+- Confused
+- Dominant
+- Insomniac
+
+The selected emotion is highlighted for a better user experience.
+
+---
+
+### 2. (Optional) Show Only GIFs
+
+Enable the **"Animated GIFs only"** checkbox if you only want animated cat memes.
+
+If left unchecked, both images and GIFs can be selected.
+
+---
+
+### 3. Click **Get Image**
+
+After selecting an emotion, press the **Get Image** button.
+
+The application:
+
+- Finds every cat that matches your selected emotion.
+- Applies the GIF filter (if enabled).
+- Randomly picks one matching cat.
+- Opens a popup displaying the selected meme.
+
+This means you'll often see a different meme even when choosing the same emotion.
+
+---
+
+### 4. Close the Meme
+
+Click the **X** button in the top-right corner of the popup to close it and choose another emotion.
+
+<img width="606" height="810" alt="cat" src="https://github.com/user-attachments/assets/0be27bcf-c1b4-41fe-9148-dbfd5d7f83be" />
+
+
+
+---
